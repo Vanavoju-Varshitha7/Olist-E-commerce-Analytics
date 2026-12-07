@@ -50,6 +50,14 @@ olist-ecommerce-analytics/
 └── requirements.txt
 ```
 
+## 📁 Dataset Source
+
+Dataset: Brazilian E-Commerce Public Dataset by Olist
+
+Source: [Kaggle Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+The dataset contains approximately 100,000 orders from 2016–2018.
+
 ## 🧹 Data Cleaning – Python
 
 - Loaded and explored the Olist dataset.
