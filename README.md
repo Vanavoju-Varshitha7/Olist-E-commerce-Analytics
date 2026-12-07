@@ -94,7 +94,7 @@ Developed an interactive dashboard with:
 
 ### Dashboard Preview
 
-![Power BI Dashboard](screenshots/powerbi_dashboard.png)
+[olist e-commerce dashboard.pdf](https://github.com/user-attachments/files/35966276/olist.e-commerce.dashboard.pdf)
 
 
 ### Interactive Filters
