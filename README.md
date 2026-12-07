@@ -92,6 +92,11 @@ Developed an interactive dashboard with:
 - Payment Method Analysis
 - Customer Details
 
+### Dashboard Preview
+
+![Power BI Dashboard](screenshots/powerbi_dashboard.png)
+
+
 ### Interactive Filters
 
 - Purchase Month
