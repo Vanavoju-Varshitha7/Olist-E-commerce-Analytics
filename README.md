@@ -106,6 +106,10 @@ Developed an interactive dashboard with:
 - Product Category
 - Order Status
 
+### Interactive Filters Overview
+<img width="1276" height="710" alt="Screenshot 2026-12-07 125724" src="https://github.com/user-attachments/assets/66c7abdf-03a1-4ac4-b82c-59488c0e6a3d" />
+
+
 ## 🌐 Streamlit Dashboard
 
 Created an interactive web application using Streamlit and Plotly.
