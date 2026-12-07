@@ -94,6 +94,8 @@ Developed an interactive dashboard with:
 
 ### Dashboard Preview
 
+<img width="1210" height="676" alt="Screenshot 2026-12-07 000807" src="https://github.com/user-attachments/assets/ad47fee6-c5ec-44fb-b80a-88c6773a9043" />
+
 [olist e-commerce dashboard.pdf](https://github.com/user-attachments/files/35966276/olist.e-commerce.dashboard.pdf)
 
 
@@ -158,6 +160,12 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+### Streamlit Preview
+
+<img width="1872" height="1001" alt="Screenshot 2026-12-07 124318" src="https://github.com/user-attachments/assets/fd30d861-26ea-424c-87ea-7149e6092f80" />
+<img width="1882" height="822" alt="Screenshot 2026-12-07 124257" src="https://github.com/user-attachments/assets/407cd731-62e9-41a1-8690-d9c9c9c5a298" />
+
+
 
 ## 💡 Skills Demonstrated
 
